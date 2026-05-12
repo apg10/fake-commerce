@@ -85,7 +85,7 @@ Cloud model role: Reviewer, architect, prompt designer, and quality-control laye
 
 ## Current Validation Status
 
-Latest known validation: **108 passed in 0.90s** (python -m pytest backend/tests -q)
+Latest known validation: **116 passed in 1.36s** (python -m pytest backend/tests -q)
 
 ### Completed Tasks
 
@@ -97,7 +97,9 @@ Latest known validation: **108 passed in 0.90s** (python -m pytest backend/tests
 - Category repository layer added with create_category, list_categories, get_category (pure SQLAlchemy, not connected to routes). python -m pytest backend/tests -q → 108 passed. ✅
 - BE-006-A4: Category repository update/delete layer added (pure SQLAlchemy, not connected to routes). python -m pytest backend/tests -q → 116 passed. ✅
 - Category repository now has full CRUD: create_category, get_category, list_categories, update_category, delete_category.
+- BE-006-A5: Repository layer audit report created and APPROVE WITH NOTES. python -m pytest backend/tests -q → 116 passed. ✅
+- Repository layer (both Product and Category) is complete and approved as pure SQLAlchemy helpers. Not wired to FastAPI routes.
 
 ### Next Recommended Task
 
-- Assign next task from task queue.
+- BE-007-A1 — Product route DB migration plan only.

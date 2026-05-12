@@ -52,3 +52,5 @@ BE-006-A2: Product repository update/delete functions added: update_product(db, 
 BE-006-A3: Category repository layer created with create_category, list_categories, get_category functions using SQLAlchemy sessions. Tests use in-memory SQLite (not production DB). 4 repository tests added. python -m pytest backend/tests -q → 108 passed.
 
 BE-006-A4: Category repository update/delete functions added: update_category(db, category_id, data) and delete_category(db, category_id). update_category handles partial field updates, empty dict preserves values, returns None for unknown. delete_category returns True/False. 8 repository tests added. python -m pytest backend/tests -q → 116 passed.
+
+BE-006-A5: Repository layer audit report created (reports/BE-006-REPOSITORY-AUDIT.md). Audit decision: APPROVE WITH NOTES. Confirmed Product and Category repositories are complete with full CRUD. APIs are still in-memory; repositories are pure SQLAlchemy helpers not wired to routes. 116 tests passing. Next task: BE-007-A1 — Product route DB migration plan only.

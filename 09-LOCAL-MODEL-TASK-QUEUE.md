@@ -27,6 +27,7 @@
 - BE-006-A2: product repository update/delete (pure SQLAlchemy layer, not connected to routes) COMPLETE ✅
 - BE-006-A3: category repository create/list/get (pure SQLAlchemy layer, not connected to routes) COMPLETE ✅
 - BE-006-A4: category repository update/delete (pure SQLAlchemy layer, not connected to routes) COMPLETE ✅
+- BE-006-A5: repository layer audit report COMPLETE ✅ — APPROVE WITH NOTES. Both Product and Category repos have full CRUD. Not wired to routes.
 - BE-100: cart model, crud, tests todo ❗
 - BE-100: cart model, crud, tests todo ❗
 - BE-110: order model, crud, tests todo ❗
@@ -52,6 +53,8 @@
 ✅ Category repository (create_category, list_categories, get_category). Validated with: 'python -m pytest backend/tests -q' → 108 passed + 4 tests.
 ✅ Category repository is pure SQLAlchemy, uses in-memory SQLite for tests, not connected to FastAPI routes.
 ✅ Category repository now has full CRUD: create_category, get_category, list_categories, update_category, delete_category.
+✅ BE-006-A5: Repository layer audit report created and APPROVED WITH NOTES. Product and Category repos full CRUD confirmed. APIs still in-memory. 116 tests passing.
+✅ Audit report: reports/BE-006-REPOSITORY-AUDIT.md
 
 ⚠️ Do not mark any future implementation task as complete unless the task is fully finished and context is reviewed.
 

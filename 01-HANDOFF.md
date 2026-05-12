@@ -113,8 +113,16 @@ Current project status:
 - Category API now supports create, list, retrieve, partial update, and delete.
 - In-memory storage for routes. SQLAlchemy models defined and repository layer added but not connected to routes.
 - Product repository layer (full CRUD): create_product, get_product, list_products, update_product, delete_product (pure SQLAlchemy, not connected to routes).
+- Category repository layer (full CRUD): create_category, get_category, list_categories, update_category, delete_category (pure SQLAlchemy, not connected to routes).
 - GET /products supports optional is_active (bool), limit (1-100), offset (>=0) query parameters.
 - Category schemas: CategoryBase, CategoryCreate, CategoryUpdate, CategoryRead added.
 - All existing product endpoints functional.
-- 104 tests total.
+- 116 tests total.
+
+✅ Completed task: BE-006-A5 (repository layer audit report)
+✅ Validation: 'python -m pytest backend/tests -q' → 116 passed.
+✅ Audit report created: reports/BE-006-REPOSITORY-AUDIT.md
+✅ Audit decision: APPROVE WITH NOTES
+✅ Repository layer is approved as pure SQLAlchemy helpers — not wired to FastAPI routes.
+✅ Next recommended task: BE-007-A1 — Product route DB migration plan only.
 
