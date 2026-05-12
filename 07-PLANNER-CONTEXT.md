@@ -99,7 +99,8 @@ Latest known validation: **116 passed in 1.36s** (python -m pytest backend/tests
 - Category repository now has full CRUD: create_category, get_category, list_categories, update_category, delete_category.
 - BE-006-A5: Repository layer audit report created and APPROVE WITH NOTES. python -m pytest backend/tests -q → 116 passed. ✅
 - Repository layer (both Product and Category) is complete and approved as pure SQLAlchemy helpers. Not wired to FastAPI routes.
+- BE-007-A1: Product route DB migration plan created (reports/BE-007-A1-PRODUCT-DB-MIGRATION-PLAN.md). Plan covers 8 sub-tasks (BE-007-A2 through BE-007-A9). Product-only migration. Category deferred.
 
 ### Next Recommended Task
 
-- BE-007-A1 — Product route DB migration plan only.
+- BE-007-A2 — Product route DB test fixture only.

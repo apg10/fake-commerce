@@ -126,3 +126,10 @@ Current project status:
 ✅ Repository layer is approved as pure SQLAlchemy helpers — not wired to FastAPI routes.
 ✅ Next recommended task: BE-007-A1 — Product route DB migration plan only.
 
+✅ Completed task: BE-007-A1 (product route DB migration plan)
+✅ Validation: 'python -m pytest backend/tests -q' → 116 passed.
+✅ Migration plan created: reports/BE-007-A1-PRODUCT-DB-MIGRATION-PLAN.md
+✅ Plan scope: Product API only — Category routes deferred. 8 sub-tasks defined (BE-007-A2 through BE-007-A9).
+✅ Plan covers: dependency injection, SQLAlchemy query conversion, Decimal serialization, ID auto-increment, test strategy with dependency override, and risk analysis.
+✅ Recommended immediate next task: BE-007-A2 — Product route DB test fixture only.
+
