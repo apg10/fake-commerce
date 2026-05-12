@@ -85,7 +85,7 @@ Cloud model role: Reviewer, architect, prompt designer, and quality-control laye
 
 ## Current Validation Status
 
-Latest known validation: **116 passed in 1.36s** (python -m pytest backend/tests -q)
+Latest known validation: **119 passed in 0.90s** (python -m pytest backend/tests -q)
 
 ### Completed Tasks
 
@@ -100,7 +100,15 @@ Latest known validation: **116 passed in 1.36s** (python -m pytest backend/tests
 - BE-006-A5: Repository layer audit report created and APPROVE WITH NOTES. python -m pytest backend/tests -q → 116 passed. ✅
 - Repository layer (both Product and Category) is complete and approved as pure SQLAlchemy helpers. Not wired to FastAPI routes.
 - BE-007-A1: Product route DB migration plan created (reports/BE-007-A1-PRODUCT-DB-MIGRATION-PLAN.md). Plan covers 8 sub-tasks (BE-007-A2 through BE-007-A9). Product-only migration. Category deferred.
+- BE-007-A2: Product route DB test fixture created (3 tests). python -m pytest backend/tests -q → 119 passed. ✅
+
+### BE-007-A2: Product route DB test fixture
+
+- DB test fixture created: backend/tests/test_product_routes_db.py
+- Fixtures: test_engine (in-memory SQLite), test_db (Session), override_get_db (dependency override)
+- 3 tests added: table creation, dependency override cleanup, direct repo smoke test
+- python -m pytest backend/tests -q → 119 passed
 
 ### Next Recommended Task
 
-- BE-007-A2 — Product route DB test fixture only.
+- BE-007-A3 — Migrate POST /products to DB.
